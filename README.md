@@ -1,10 +1,9 @@
 #amazing project
--used html,css and javascript
--has a interactive list to add tasks for a day
--clean and a minimalist website 
--user friendly ai
--took 1 hour to make
+-used html,css and javascript for stack
+-it was made in  1hour
+-its purpose is to make a list for your pending tasks
+-to use just scroll a bit and enter your tasks in box and press enter to make a list of tasks
+-for using it ,goto susharad.github.io
+-for source code,goto https://github.com/Susharad/Susharad.github.io
 
-
-To run just type some task in the box and press enter.It will make a list of tasks
 
