@@ -5,3 +5,6 @@
 -user friendly ai
 -took 1 hour to make
 
+
+To run just type some task in the box and press enter.It will make a list of tasks
+
